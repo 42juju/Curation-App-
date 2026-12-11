@@ -207,6 +207,3 @@ function checksum() {
    
 }
 
-function finish(){
-    alert(`Thank you for participating in my curation activity!`)
-}
