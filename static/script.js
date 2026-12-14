@@ -267,6 +267,21 @@ if (window.location.pathname.includes("display.html")) {
             <div class ="datatext">
                 <img src="${monaPhoto}" alt="Mona Lisa">
 
+                <h2> Mona Lisa </h2>
+
+                <h3>Description</h3>
+                <p> 
+                    A Renaissance portrait painted by Leonardo de Vinci,
+                    recognized for its artistic techniques and his historical significance. 
+                </p>
+
+                <h3>Storage</h3>
+                <p>
+                    Original digital image stored in JPEG format.
+                    Recommended arhcival preservation in TIFF format
+                </p>
+            </div>
+        </div>
     `;
 
     }
@@ -276,7 +291,24 @@ if (window.location.pathname.includes("display.html")) {
             <div class="artwork">
                 <div class ="datatext">
                     <img src="${baseballPhoto}" alt="Baseball Grip">
- `;
+
+                    <h2>Baseball Grip</h2>
+
+                    <h3>Description</h3>
+                    <p>
+                        A visual represenation of baseball pitching techniques.
+                        This artifact documents the fundamentals of athletic
+                        performance, sports culture, and player development.
+                    </p>
+
+                    <h3>Storage Information</h3>                    
+                    <p>
+                        Original digital image stored in JPEG format.
+                        A high-resolution archival copy 
+                    </p>
+                </div>
+            </div>
+         `;         
     }
 
     if (savedArtwork.includes("art3")) {
@@ -284,6 +316,22 @@ if (window.location.pathname.includes("display.html")) {
             <div class="artwork">
                 <div class ="datatext">
                     <img src="${Towerphoto}" alt="Eiffel Tower">
+
+                    <h2>Eiffel Tower</h2>
+
+                    <h3>Description</h3>
+                    <p>
+                        An iconic architectural landmark completed in 1889. 
+                        The Eiffel Tower represents engineering innovation, 
+                        architectual development, and french cultural heritage. 
+                    </p>
+
+                    <h3> Storage Information</h3>
+                    <p>
+                        Original digital image stored in JPEG format.
+                        Recommended archival preservation in TIFF format
+                        for long-term image retention
+                    </p>
 
                  `;
     }
