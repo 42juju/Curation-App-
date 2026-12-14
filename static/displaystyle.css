@@ -56,14 +56,14 @@ nav > a:hover {
 img{
     border-radius: 20px;
 }
-.artworkDisplay{
-    display: block;
-    font-size: medium;
-    max-width: 700px;
+.datatext{
+     width: 100%;
+    max-width: 900px;
     box-sizing: border-box;
     padding: 40px;
-    background: rgba(10, 15, 20, 0.70);
+    background: rgba(10, 15, 20, 0.90);
     border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
     color: white;
-    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4); 
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
 }
