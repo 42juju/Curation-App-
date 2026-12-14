@@ -14,3 +14,8 @@ https://www.pinterest.com/nikkijanhenley/baseball-drawings/
 https://quiltripping.com/memories-eiffel-tower/ 
 
 
+########IMPORTANT EDIT NEEDS ###################### DELETE ONCE DONE 
+#Add this as the new background for display page 
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTehhooXnyCjDgTMlPBTJN3hTQBiV6dkADWdCgQKDINYA&s=10
+
+#Add description for all of the artifacts on the final pages 
