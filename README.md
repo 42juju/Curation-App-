@@ -12,3 +12,8 @@ https://monalisa.org/2013/10/26/the-earlier-version-of-the-mona-lisa-as-the-port
 https://www.pinterest.com/nikkijanhenley/baseball-drawings/ 
 
 https://quiltripping.com/memories-eiffel-tower/ 
+
+#Add this as the new background for display page 
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTehhooXnyCjDgTMlPBTJN3hTQBiV6dkADWdCgQKDINYA&s=10
+
+#Add description for all of the artifacts on the final pages 
