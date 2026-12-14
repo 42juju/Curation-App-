@@ -1,3 +1,4 @@
+
 //creating a fucntion that handles the user input 
 function Player() {
 
@@ -36,6 +37,7 @@ function InstrAlert(){
 //creating a global variable so i can update my artifact count 
 let selectedArtwork = new Set(); //creating an array that doesn't accept duplicate indexes
 let amount = 2;
+let fileCheck = false; 
 //assigning key values 
 const art1 = document.getElementById("art1");
 const art2 = document.getElementById("art2");
@@ -75,7 +77,7 @@ function SaveChoice(event){
 
             } else if (event.target.id === "art3") {
                 selectedArtwork.add("art3");
-                alert(`You selected The Scream! You currently have saved ${selectedArtwork.size} artifacts. You can save ${amount - 1} more.`);
+                alert(`You selected The Eifle Tower! You currently have saved ${selectedArtwork.size} artifacts. You can save ${amount - 1} more.`);
                 amount = (amount - 1);
             
             }
@@ -185,7 +187,10 @@ function checksum() {
     // Validation
     if (filename === "" || checksum === "") {
         alert("Please select an artifact and checksum!");
+        fileCheck = false;
         return;
+    }else{
+        fileCheck = true;
     }
 
     // Retrieving the original checksum for the selected artifact
@@ -207,3 +212,64 @@ function checksum() {
    
 }
 
+function display(){
+
+
+    console.log("Display function is running!");
+
+    if (fileCheck === false) {
+        alert("Please check your files before you go on.");
+    } else {
+
+        // Retrieve the artwork already saved from collection.html
+        const savedArtwork = JSON.parse(
+            sessionStorage.getItem("selectedArtwork") || "[]"
+        );
+
+        // Save the artwork again
+        sessionStorage.setItem(
+            "selectedArtwork",
+            JSON.stringify(savedArtwork)
+        );
+
+        console.log("Storage:", sessionStorage.getItem("selectedArtwork"));
+        console.log("Hello");
+
+        window.location.href = "display.html";
+        if(selectedArtwork[0]==='art1'){
+            document.getElementById("artworkDisplay").textContent = username;
+        }
+    }
+}
+//Saving choosen from saved artwork to the display page
+
+// Saving chosen artwork to the display page
+if (window.location.pathname.includes("display.html")) {
+
+    console.log("I am now on the display page!");
+
+    // Creating variables for image sources
+    const Towerphoto = 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3I55mTNhPOwVoLJZ1AwIUxr51pl7ZClza3zGBFCSR2Q&s=10';
+
+    const baseballPhoto = 'https://i.pinimg.com/236x/4a/fc/1f/4afc1fb182c1e1fee03e8d211f919bac.jpg';
+
+    const monaPhoto = 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/330px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail';
+
+    const savedArtwork = JSON.parse(
+        sessionStorage.getItem("selectedArtwork") || "[]"
+    );
+
+    const artworkDisplay = document.getElementById("artworkDisplay");
+
+    if (savedArtwork.includes("art1")) {
+        artworkDisplay.innerHTML += `<img src="${monaPhoto}" alt="Mona Lisa">`;
+    }
+
+    if (savedArtwork.includes("art2")) {
+        artworkDisplay.innerHTML += `<img src="${baseballPhoto}" alt="Baseball Grip">`;
+    }
+
+    if (savedArtwork.includes("art3")) {
+        artworkDisplay.innerHTML += `<img src="${Towerphoto}" alt="Eiffel Tower">`;
+    }
+}
